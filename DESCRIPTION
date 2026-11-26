@@ -1,6 +1,6 @@
 Package: discrim
 Title: Model Wrappers for Discriminant Analysis
-Version: 1.1.0
+Version: 1.2.0
 Authors@R: c(
     person("Emil", "Hvitfeldt", , "emil.hvitfeldt@posit.co", role = c("aut", "cre"),
            comment = c(ORCID = "0000-0002-0679-1945")),
@@ -22,10 +22,10 @@ URL: https://github.com/tidymodels/discrim,
         https://discrim.tidymodels.org/
 BugReports: https://github.com/tidymodels/discrim/issues
 Depends: parsnip (>= 0.2.0), R (>= 4.1)
-Imports: dials, rlang, stats, tibble, withr
-Suggests: covr, dplyr, earth, ggplot2, hardhat, klaR, knitr, MASS, mda,
-        mlbench, modeldata, naivebayes, rmarkdown, sda, sparsediscrim
-        (>= 0.3.0), spelling, testthat (>= 3.0.0), xml2
+Imports: dials (>= 1.4.5), rlang, stats, tibble, withr
+Suggests: covr, dplyr, earth, generics, ggplot2, hardhat, klaR, knitr,
+        MASS, mda, mlbench, modeldata, naivebayes, rmarkdown, sda,
+        sparsediscrim (>= 0.3.0), spelling, testthat (>= 3.0.0), xml2
 Config/Needs/website: tidymodels/tidymodels, tidyverse/tidytemplate
 Config/testthat/edition: 3
 Config/usethis/last-upkeep: 2025-04-24
@@ -34,11 +34,11 @@ Language: en-US
 LazyData: true
 RoxygenNote: 7.3.3
 NeedsCompilation: no
-Packaged: 2025-12-01 23:23:41 UTC; emilhvitfeldt
+Packaged: 2026-11-25 21:26:49 UTC; emilhvitfeldt
 Author: Emil Hvitfeldt [aut, cre] (ORCID:
     <https://orcid.org/0000-0002-0679-1945>),
   Max Kuhn [aut] (ORCID: <https://orcid.org/0000-0003-2402-136X>),
   Posit Software, PBC [cph, fnd] (ROR: <https://ror.org/03wc8by49>)
 Maintainer: Emil Hvitfeldt <emil.hvitfeldt@posit.co>
 Repository: CRAN
-Date/Publication: 2025-12-02 06:10:48 UTC
+Date/Publication: 2026-11-26 08:30:26 UTC
